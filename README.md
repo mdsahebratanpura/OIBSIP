@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retail Sales Data Analysis – EDA
 
 ## Project Overview
@@ -53,3 +54,6 @@ Md Saheb
 
 ## Internship
 Oasis Infobyte – Data Analytics Internship
+=======
+# OIBSIP
+>>>>>>> f818459519dbe3df0f1c17e7d1d9a308cf64dc60
